@@ -1,0 +1,20 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# Document ingestion
+python-docx
+pdfplumber
+
+# Embeddings
+sentence-transformers
+torch
+
+# Vector stores
+faiss-cpu
+chromadb
+
+# Utilities
+numpy
